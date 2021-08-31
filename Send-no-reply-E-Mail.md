@@ -7,8 +7,10 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
 5. add parameter Headers<br/>
 6. add the Headers values<br/>
 <br/>
-Accept   application/json;odata=verbose<br/>
-content-type   application/json;odata=verbose<br/>
+<table>
+<tr><td>Accept</td><td>application/json;odata=verbose</td></tr>
+<tr><td>content-type</td><td>application/json;odata=verbose</td></tr>
+</table>
 <br/>
 7. add parameter Body<br/>
    add the JSON Body<br/>
