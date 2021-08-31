@@ -1,21 +1,18 @@
 How can send no-reply E-Mail form SharePoint Online REST API.
 
-
-
-add action "Send an HTTP request to SharePoint
-select the site collection
-set Methode to "POST"
-set the Url to "_api/SP.Utilities.Utility.SendEmail"
-add parameter Headers
-add the Headers values
-
-
+1. add action "Send an HTTP request to SharePoint
+2. select the site collection
+3. set Methode to "POST"
+4. set the Url to "_api/SP.Utilities.Utility.SendEmail"
+5. add parameter Headers
+6. add the Headers values
 
 Accept	application/json;odata=verbose
 content-type	application/json;odata=verbose
-​​​​​​​
-add parameter Body
-add the JSON Body
+
+7. add parameter Body
+   add the JSON Body
+
 {
     'properties': {
         '__metadata': { 'type': 'SP.Utilities.EmailProperties' },
@@ -41,3 +38,4 @@ add the JSON Body
 if you don't want to add the importance high flag, remove the "AdditionalHeaders" json-property.
 if you wont add another properties change the "AdditionalHeaders" json-property.
 
+![](https://github.com/BorisLand/SharePoint-REST-API-V1/blob/main/SP.Utilities.Utility.SendEmail/Images/SendMail01.png)
