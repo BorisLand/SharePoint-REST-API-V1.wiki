@@ -16,7 +16,7 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
 7. add parameter Body<br/>
    add the JSON Body
 
-```json
+```javascript
 {
      'properties': {
          '__metadata': { 'type': 'SP.Utilities.EmailProperties' },
