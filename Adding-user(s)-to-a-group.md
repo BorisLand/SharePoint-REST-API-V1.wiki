@@ -3,7 +3,7 @@
 1. add action "Send an HTTP request to SharePoint
 2. select the site collection
 3. set Methode to "POST"
-4. set the Url to "_api/Web/SiteGroups/GetByName('<grouname>')/users"
+4. set the Url to "_api/Web/SiteGroups/GetByName('grouname')/users"
 5. add parameter Headers
 
 | Key  | Value |
