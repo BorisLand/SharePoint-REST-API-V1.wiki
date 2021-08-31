@@ -5,3 +5,6 @@ This Wiki contains examples for SharePoint REST API V1
 
 **_api/Web/SiteGroups**
 - [Adding user(s) to Sharepoint group](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Adding-user(s)-to-a-group)
+
+** _api/Lists **
+- [Break Role Inheritance](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Break-List-Item-Permissions)
