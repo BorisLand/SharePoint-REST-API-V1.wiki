@@ -13,8 +13,9 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
 </table>
 <br/>
 7. add parameter Body<br/>
-   add the JSON Body<br/>
-<br/>
+   add the JSON Body
+
+```json
 {
      'properties': {
          '__metadata': { 'type': 'SP.Utilities.EmailProperties' },
@@ -36,6 +37,7 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
          }
      }
  }
+```
 
 if you don't want to add the importance high flag, remove the "AdditionalHeaders" json-property.<br/>
 if you wont add another properties change the "AdditionalHeaders" json-property.<br/>
