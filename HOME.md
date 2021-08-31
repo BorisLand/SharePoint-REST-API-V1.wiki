@@ -7,6 +7,6 @@ This Wiki contains examples for SharePoint REST API V1
 - [Adding user(s) to Sharepoint group](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Adding-user(s)-to-a-group)
 
 **_api/Lists**
+- [Add "Member Group" with read permissions](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Add-%22Member-Group%22-with-Read-Permissions)
 - [Break Role Inheritance](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Break-List-Item-Permissions)
 - [Remove "Member Group" with edit permissions](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Remove-default-%22Member-Group%22-with-Edit-Permissions)
-- [Add "Member Group" with read permissions](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Add-%22Member-Group%22-with-Read-Permissions)
