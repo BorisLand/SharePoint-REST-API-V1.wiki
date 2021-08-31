@@ -8,3 +8,4 @@ This Wiki contains examples for SharePoint REST API V1
 
 **_api/Lists**
 - [Break Role Inheritance](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Break-List-Item-Permissions)
+- [Remove "Member Group" with edit permissions](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Remove-default-%22Member-Group%22-with-Edit-Permissions)
