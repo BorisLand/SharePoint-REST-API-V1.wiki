@@ -1,4 +1,4 @@
-How can send no-reply E-Mail form SharePoint Online REST API V1
+**How can send no-reply E-Mail form SharePoint Online REST API V1**
 
 1. add action "Send an HTTP request to SharePoint
 2. select the site collection
