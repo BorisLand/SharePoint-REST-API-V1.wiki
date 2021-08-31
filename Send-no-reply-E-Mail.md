@@ -17,4 +17,4 @@ How can add an user to SharePoint group with REST API. V1
 
 
 
-![](https://github.com/BorisLand/SharePoint-REST-API-V1/blob/main/Images/AddingUsersToGroup.png)
+![](https://github.com/BorisLand/SharePoint-REST-API-V1/blob/main/Images/SP.Utilities.Utility.SendEmail.png)
