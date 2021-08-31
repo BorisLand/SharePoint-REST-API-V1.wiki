@@ -36,7 +36,7 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
          }
      }
  }
-<br/>
+
 if you don't want to add the importance high flag, remove the "AdditionalHeaders" json-property.<br/>
 if you wont add another properties change the "AdditionalHeaders" json-property.<br/>
 <br/>
