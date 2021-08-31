@@ -42,5 +42,5 @@ if you wont add another properties change the "AdditionalHeaders" json-property.
 
 ![](https://github.com/BorisLand/SharePoint-REST-API-V1/blob/main/Images/SP.Utilities.Utility.SendEmail.png)
 
-
+**Links**
 - [https://docs.microsoft.com/de-de/previous-versions/office/sharepoint-visio/jj246022%28v=office.15%29](https://docs.microsoft.com/de-de/previous-versions/office/sharepoint-visio/jj246022%28v=office.15%29)
