@@ -37,5 +37,7 @@ How can add an user to SharePoint group with REST API. V1
 }
 ```
 
+if you don't want to add the importance high flag, remove the "AdditionalHeaders" json-property.
+if you wont add another properties change the "AdditionalHeaders" json-property.
 
 ![](https://github.com/BorisLand/SharePoint-REST-API-V1/blob/main/Images/SP.Utilities.Utility.SendEmail.png)
