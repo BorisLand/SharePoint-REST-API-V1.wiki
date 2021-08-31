@@ -15,27 +15,27 @@ How can send no-reply E-Mail form SharePoint Online REST API.<br/>
 7. add parameter Body<br/>
    add the JSON Body<br/>
 <br/>
-{<br/>
-     'properties': {<br/>
-         '__metadata': { 'type': 'SP.Utilities.EmailProperties' },<br/>
-         'From': '<mail adress>',<br/>
-         'To': { 'results': ['<mail adress>'] },<br/>
-         'Subject': 'Subject Text',<br/>
-         'Body': 'Body Text',<br/>
-         "AdditionalHeaders":{<br/>
-             "__metadata":{ "type": "Collection(SP.KeyValue)" },<br/>
-             "results":<br/>
-             [<br/>
-                 {<br/>
-                     "__metadata": {"type": 'SP.KeyValue'},<br/>
-                     "Key": "Importance",<br/>
-                     "Value": 'High',
-                     "ValueType": "Edm.String"<br/>
-                 }<br/>
-             ]<br/>
-         }<br/>
-     }<br/>
- }<br/>
+`{<br/>`
+     `'properties': {<br/>`
+         `'__metadata': { 'type': 'SP.Utilities.EmailProperties' },<br/>`
+         `'From': '<mail adress>',<br/>`
+         `'To': { 'results': ['<mail adress>'] },<br/>`
+         `'Subject': 'Subject Text',<br/>`
+         `'Body': 'Body Text',<br/>`
+         `"AdditionalHeaders":{<br/>`
+             `"__metadata":{ "type": "Collection(SP.KeyValue)" },<br/>`
+             `"results":<br/>`
+             `[<br/>`
+                 `{<br/>`
+                     `"__metadata": {"type": 'SP.KeyValue'},<br/>`
+                     `"Key": "Importance",<br/>`
+                     `"Value": 'High',`
+                     `"ValueType": "Edm.String"<br/>`
+                 `}<br/>`
+             `]<br/>`
+         `}<br/>`
+     `}<br/>`
+ `}<br/>`
 <br/>
 if you don't want to add the importance high flag, remove the "AdditionalHeaders" json-property.<br/>
 if you wont add another properties change the "AdditionalHeaders" json-property.<br/>
