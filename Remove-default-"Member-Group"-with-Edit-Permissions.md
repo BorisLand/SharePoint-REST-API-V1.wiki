@@ -4,6 +4,7 @@
 2. select the site collection
 3. set Methode to "POST"
 4. set the Url "/_api/Lists/GetByTitle('List Title')/items('add id field')/roleassignments/removeroleassignment(principalid='groupID',roledefid='permission level')"
+
 **groupID:**
 Member Group = 5
 Visitor Group = 4
