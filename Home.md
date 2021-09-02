@@ -12,4 +12,4 @@ This Wiki contains examples for SharePoint REST API V1
 - [Remove "Member Group" with edit permissions](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Remove-default-%22Member-Group%22-with-Edit-Permissions)
 
 **_api/web/lists/GetByTitle('Site%20Pages')/GetItemById(2)/Comments**
-- 
+- [Site Comments](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Comments)
