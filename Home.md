@@ -13,3 +13,6 @@ This Wiki contains examples for SharePoint REST API V1
 
 **_api/web/lists/GetByTitle('Site%20Pages')/GetItemById(2)/Comments**
 - [Site Comments](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/Comments)
+
+** _api/web/lists/GetbyTitle('x1')/items(@{body('Get_file_properties')?['ID']})/validateUpdateListItem
+- [validateUpdateListItem](https://github.com/BorisLand/SharePoint-REST-API-V1/wiki/validateUpdateListItem)
